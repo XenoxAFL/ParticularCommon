@@ -5,14 +5,15 @@ Oberflächen einheitlich aussehen. Änderungen hier gelten nach dem nächsten
 Build für jedes Plugin, das den Ordner einbindet.
 
 Vorbild für den Look ist outSIDer: dunkle, gebürstete Metallflächen mit Schrauben,
-orangener Akzent (`#e8954a`), schwarze Rahmen um Titel und Logo, bunter Streifen
-unter der Kopfzeile, Montserrat.
+orangener Akzent (`#e8954a`), schwarze Rahmen um Titel und Logo, Montserrat.
+Der bunte Streifen unter der Kopfzeile ist das C64-Zeichen von outSIDer und gehört
+nicht zum gemeinsamen Look.
 
 ## Inhalt
 
 | Datei | Was drin ist |
 |---|---|
-| `include/ParticularStyle.h` | Farben, gebürstetes Metall (`drawMetalPanel`, `fillBrushed`, `brushedTexture`), Schrauben, Titel-/Logo-Rahmen (`drawBadge`), Vertiefungen (`drawRecess`), Farbstreifen (`drawColourStrip`) |
+| `include/ParticularStyle.h` | Farben, gebürstetes Metall (`drawMetalPanel`, `fillBrushed`, `brushedTexture`), Schrauben, Titel-/Logo-Rahmen (`drawBadge`), Vertiefungen (`drawRecess`) |
 | `include/SegmentedControl.h` | Segment-Schalter für Choice-Parameter |
 | `include/PresetBar.h` | Preset-Leiste |
 | `Resources/` | Logo, Montserrat Medium/SemiBold/Bold (SIL Open Font License) |

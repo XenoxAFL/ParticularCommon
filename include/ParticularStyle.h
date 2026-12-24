@@ -6,7 +6,8 @@
 //==============================================================================
 // Gemeinsamer Look aller Particular-Sound-Plugins (Vorbild: outSIDer):
 // dunkle, gebürstete Metallflächen (eloxiertes Alu) mit Schrauben, orangener
-// Akzent, Rahmen für Titel und Logo, bunter Streifen unter dem Kopfbereich.
+// Akzent, Rahmen für Titel und Logo. (Den bunten C64-Streifen unter der
+// Kopfzeile hat nur outSIDer, er gehört bewusst nicht hierher.)
 // Diese Datei hat keine weiteren Abhängigkeiten und lässt sich 1:1 kopieren.
 //
 // Wer hier etwas ändert, ändert den Look aller Plugins, die ParticularCommon
@@ -187,25 +188,5 @@ namespace ParticularStyle
         g.drawRoundedRectangle (r.translated (0.0f, -0.5f).reduced (0.5f), radius, 1.0f);
         g.setColour (juce::Colour (0x14ffffff));
         g.drawRoundedRectangle (r.expanded (0.5f), radius, 1.0f);
-    }
-
-    //==========================================================================
-    // Bunter Streifen unter dem Kopfbereich
-    inline void drawColourStrip (juce::Graphics& g, juce::Rectangle<float> r)
-    {
-        static const juce::Colour colours[] = {
-            juce::Colour (0xff8a4a3c), juce::Colour (0xffa86a5a), juce::Colour (0xff8a6a3a), juce::Colour (0xffb0b45a),
-            juce::Colour (0xff86b46a), juce::Colour (0xff4e8a4e), juce::Colour (0xff4f8aa0), juce::Colour (0xff6a4aa8),
-            juce::Colour (0xff3e2f7a), juce::Colour (0xff8a4a9a), juce::Colour (0xff8a8a8a), juce::Colour (0xff4a4a4a) };
-
-        constexpr int n = (int) (sizeof (colours) / sizeof (colours[0]));
-        constexpr float gap = 3.0f;
-        const float w = (r.getWidth() - gap * (n - 1)) / (float) n;
-
-        for (int i = 0; i < n; ++i)
-        {
-            g.setColour (colours[i]);
-            g.fillRoundedRectangle (r.getX() + (float) i * (w + gap), r.getY(), w, r.getHeight(), r.getHeight() * 0.5f);
-        }
     }
 }
